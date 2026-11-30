@@ -32,7 +32,7 @@ msgstr "Piekļūt mapēm, dokumentiem un noņemamiem datu nesējiem"
 #. Trash
 #: panel-plugin/model_system.c:151
 msgid "Trash"
-msgstr "Miskaste"
+msgstr "Atkritne"
 
 #: panel-plugin/model_system.c:188
 msgid "Desktop"
@@ -41,7 +41,7 @@ msgstr "Darbvirsma"
 #. File System (/)
 #: panel-plugin/model_system.c:204
 msgid "File System"
-msgstr "Failu sistēma"
+msgstr "Datņu sistēma"
 
 #. TRANSLATORS: this will result in "<path> on <hostname>"
 #: panel-plugin/model_user.c:256
@@ -121,7 +121,7 @@ msgstr "Ierīce „%s” tiek izgrūsta. Tas var aizņemt kādu laiku"
 
 #: panel-plugin/view.c:659
 msgid "Search for Files"
-msgstr "Meklēt failus"
+msgstr "Meklēt datnes"
 
 #: panel-plugin/view.c:700
 msgid "_Clear"
@@ -223,7 +223,7 @@ msgstr "Atvērt termināli šeit"
 
 #: panel-plugin/support.c:206
 msgid "Empty Trash"
-msgstr "Iztukšot miskasti"
+msgstr "Iztukšot atkritni"
 
 #: panel-plugin/xfce4-popup-places.sh:28
 msgid "Usage:"
