@@ -62,15 +62,15 @@ msgstr "Neizdevās atmontēt „%s”"
 #: panel-plugin/model_volumes.c:170 panel-plugin/model_volumes.c:193
 #, c-format
 msgid "Failed to mount \"%s\""
-msgstr "Neizdevās montēt „%s”"
+msgstr "Neizdevās piemontēt „%s”"
 
 #: panel-plugin/model_volumes.c:478
 msgid "Mount and Open"
-msgstr "Montēt un atvērt"
+msgstr "Piemontēt un atvērt"
 
 #: panel-plugin/model_volumes.c:491
 msgid "Mount"
-msgstr "Montēt"
+msgstr "Piemontēt"
 
 #: panel-plugin/model_volumes.c:511
 msgid "Eject"
@@ -181,7 +181,7 @@ msgstr "Rādīt _noņemamos datu nesējus"
 #. MENU: - Mount and Open (indented)
 #: panel-plugin/cfg.c:531
 msgid "Mount and _Open on click"
-msgstr "Noklikšķinot montēt un _atvērt"
+msgstr "Noklikšķinot piemontēt un _atvērt"
 
 #. MENU: Show GTK Bookmarks
 #: panel-plugin/cfg.c:545
