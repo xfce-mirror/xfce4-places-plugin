@@ -25,7 +25,7 @@ msgstr "Орындар"
 
 #: panel-plugin/places.desktop.in:5
 msgid "Access folders, documents, and removable media"
-msgstr "Бумалар, құжаттар мен ауыстырмалы тасымалдағыштарға қатынас құру"
+msgstr "Бумаларға, құжаттарға және алынбалы тасымалдағыштарға қол жеткізу"
 
 #. Trash
 #: panel-plugin/model_system.c:151
@@ -45,26 +45,26 @@ msgstr "Файлдық жүйе"
 #: panel-plugin/model_user.c:256
 #, c-format
 msgid "%s on %s"
-msgstr "%s, %s жерінде"
+msgstr "%s (%s ішінде)"
 
 #: panel-plugin/model_volumes.c:71
 #, c-format
 msgid "Failed to eject \"%s\""
-msgstr "\"%s\" шығару сәтсіз аяқталды"
+msgstr "«%s» құрылғысын шығару сәтсіз аяқталды"
 
 #: panel-plugin/model_volumes.c:120
 #, c-format
 msgid "Failed to unmount \"%s\""
-msgstr "\"%s\" тіркеуден босату сәтсіз аяқталды"
+msgstr "«%s» құрылғысын тіркеуден шығару сәтсіз аяқталды"
 
 #: panel-plugin/model_volumes.c:170 panel-plugin/model_volumes.c:193
 #, c-format
 msgid "Failed to mount \"%s\""
-msgstr "\"%s\" тіркеу сәтсіз аяқталды"
+msgstr "«%s» құрылғысын тіркеу сәтсіз аяқталды"
 
 #: panel-plugin/model_volumes.c:478
 msgid "Mount and Open"
-msgstr "Тіркеу мен ашу"
+msgstr "Тіркеу және ашу"
 
 #: panel-plugin/model_volumes.c:491
 msgid "Mount"
@@ -76,12 +76,12 @@ msgstr "Шығару"
 
 #: panel-plugin/model_volumes.c:521
 msgid "Unmount"
-msgstr "Тіркеуден босату"
+msgstr "Тіркеуден шығару"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: panel-plugin/model_volumes_notify.c:128
 msgid "Unmounting device"
-msgstr "Құрылғыны тіркеуден босату"
+msgstr "Құрылғы тіркеуден шығарылуда"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: panel-plugin/model_volumes_notify.c:131
@@ -89,13 +89,13 @@ msgstr "Құрылғыны тіркеуден босату"
 msgid ""
 "The device \"%s\" is being unmounted by the system. Please do not remove the"
 " media or disconnect the drive"
-msgstr "\"%s\" құрылғысын жүйе тіркеуден босатуда. Дискті не тасушыны әзірше алып тастамаңыз."
+msgstr "Жүйе «%s» құрылғысын тіркеуден шығарып жатыр. Дискіні немесе тасымалдағышты әзірге алып тастамаңыз."
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: panel-plugin/model_volumes_notify.c:138
 #: panel-plugin/model_volumes_notify.c:262
 msgid "Writing data to device"
-msgstr "Құрылғыға ақпаратты жазу"
+msgstr "Құрылғыға деректер жазылуда"
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: panel-plugin/model_volumes_notify.c:141
@@ -104,7 +104,7 @@ msgstr "Құрылғыға ақпаратты жазу"
 msgid ""
 "There is data that needs to be written to the device \"%s\" before it can be"
 " removed. Please do not remove the media or disconnect the drive"
-msgstr "\"%s\" құрылғысы алынғанша дейін, оған жазылу керек ақпарат бар. Дискті не тасушыны әзірше алып тастамаңыз."
+msgstr "«%s» құрылғысын ажыратпас бұрын оған деректер жазылуы керек. Дискіні немесе тасымалдағышты әзірге алып тастамаңыз."
 
 #. TRANSLATORS: Please use the same translation here as in Thunar
 #: panel-plugin/model_volumes_notify.c:253
@@ -115,7 +115,7 @@ msgstr "Құрылғы шығарылуда"
 #: panel-plugin/model_volumes_notify.c:256
 #, c-format
 msgid "The device \"%s\" is being ejected. This may take some time"
-msgstr "\"%s\" құрылғысы шығарылуда. Бұл әрекет біраз уақытты алуы мүмкін"
+msgstr "«%s» құрылғысы шығарылуда. Бұл әрекет біраз уақытты алуы мүмкін"
 
 #: panel-plugin/view.c:659
 msgid "Search for Files"
@@ -146,20 +146,20 @@ msgstr "Көр_сету"
 
 #: panel-plugin/cfg.c:483
 msgid "Icon Only"
-msgstr "Тек таңбашалар"
+msgstr "Тек таңбаша"
 
 #: panel-plugin/cfg.c:484
 msgid "Label Only"
-msgstr "Тек жазу"
+msgstr "Тек жапсырма"
 
 #: panel-plugin/cfg.c:485
 msgid "Icon and Label"
-msgstr "таңбаша мен жазуы"
+msgstr "Таңбаша мен жапсырма"
 
 #. BUTTON: Label text entry
 #: panel-plugin/cfg.c:495
 msgid "_Label"
-msgstr "Ж_азуы"
+msgstr "Жапсы_рма"
 
 #. MENU
 #: panel-plugin/cfg.c:508
@@ -174,12 +174,12 @@ msgstr "Мә_зірде таңбашаларды көрсету"
 #. MENU: Show Removable Media
 #: panel-plugin/cfg.c:522
 msgid "Show _removable media"
-msgstr "Ауыст_ырмалы тасымалдағыштарды көрсету"
+msgstr "Алынбалы _тасымалдағыштарды көрсету"
 
 #. MENU: - Mount and Open (indented)
 #: panel-plugin/cfg.c:531
 msgid "Mount and _Open on click"
-msgstr "Шерткенде тіркеу мен а_шу"
+msgstr "Шерткенде тіркеу және а_шу"
 
 #. MENU: Show GTK Bookmarks
 #: panel-plugin/cfg.c:545
@@ -199,7 +199,7 @@ msgstr "Тазарту опц_иясын көрсету"
 #. RECENT DOCUMENTS: Number to display
 #: panel-plugin/cfg.c:587
 msgid "_Number to display"
-msgstr "Көрсетіле_тін саны"
+msgstr "Көрсетіле_тін элементтер саны"
 
 #. SEARCH
 #: panel-plugin/cfg.c:614
@@ -229,7 +229,7 @@ msgstr "Қолданылуы:"
 
 #: panel-plugin/xfce4-popup-places.sh:29
 msgid "OPTION"
-msgstr "OPTION"
+msgstr "ОПЦИЯ"
 
 #: panel-plugin/xfce4-popup-places.sh:31
 msgid "Options:"
@@ -245,4 +245,4 @@ msgstr "Көмек опцияларын көрсету"
 
 #: panel-plugin/xfce4-popup-places.sh:34
 msgid "Print version information and exit"
-msgstr "Нұсқа ақпаратын шығару мен шығу"
+msgstr "Нұсқа туралы ақпаратты шығарып, жұмысты аяқтау"
