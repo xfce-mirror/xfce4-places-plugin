@@ -1,3 +1,33 @@
+1.9.1 (2026-12-23)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- Use xfce_panel_gtk_show_about_dialog if available
+- cppcheck: Fix knownConditionTrueFalse
+- gobject-linter: Fix strcmp_explicit_comparison
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix missing_autoptr_cleanup
+- gobject-linter: Fix missing_implementation
+- gobject-linter: Fix use_explicit_default_flags
+- gobject-linter: Fix g_error_leak
+- gobject-linter: Fix use_clear_functions
+- build: Bump min required versions
+- Remove G_GNUC_CONST
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- Do not use g_intern_static_string
+- Fix wrong type declaration
+- Don't reset plugin pointer when disposed
+- Do not play with plugin reference count
+- Avoid crashes when unrefing return data from g_file_icon_get_file
+- build: Fix typo in optimization level
+- README.md: Add uninstall info
+- Stop using xfce_panel_plugin_(block|unblock)_menu
+- Remove autotools build
+- I18n: Update po/LINGUAS list
+- Translation Updates:
+  Czech, English (Canada), Georgian, Kazakh, Lao, Latvian, Occitan
+  (post 1500), Polish, Slovenian, Uyghur, Vietnamese
+
 1.9.0 (2025-05-20)
 =====
 Meson has been added as a build system in this release, and the
